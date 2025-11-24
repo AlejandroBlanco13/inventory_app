@@ -1,0 +1,28 @@
+[general]
+idioma = "es"
+theme = "dark"
+export_path = "reportes/"
+autosave_interval = 120
+color_ok = "green"
+color_faltante = "red"
+color_sobrante = "orange"
+color_duplicado = "yellow"
+
+[excel]
+extensiones = ["xls", "xlsx"]
+columna_codigo = "ARTÍCULO"
+columna_cantidad = "CANTIDAD"
+columna_descripcion = "DESCRIPCIÓN ARTÍCULO"
+
+[reportes]
+formato = "xlsx"
+incluir_no_encontrados = true
+incluir_resumen = true
+
+[auditoria]
+archivo_log = "logs/auditoria.log"
+nivel = "INFO"
+
+[comparacion]
+tolerancia = 0
+incluir_sobrantes = true
